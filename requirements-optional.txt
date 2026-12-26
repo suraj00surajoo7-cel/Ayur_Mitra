@@ -1,0 +1,4 @@
+# optional extras
+google-cloud-speech>=2.27.0   # server-side speech-to-text fallback
+torch
+transformers                  # NLLB translation of dataset text into KN/TA/TE

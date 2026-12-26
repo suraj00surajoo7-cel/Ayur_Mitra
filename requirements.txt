@@ -1,3 +1,6 @@
+gunicorn
 flask
 edge-tts
 deep-translator
+
+
